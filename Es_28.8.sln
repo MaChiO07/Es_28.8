@@ -1,11 +1,15 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36109.1 d17.14
+VisualStudioVersion = 17.14.36109.1
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Es_28.8", "Es_28.8\Es_28.8.csproj", "{E3B0944B-A4D3-4DFB-90BE-B89051D0873B}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NoleggioLibrary", "NoleggioLibrary\NoleggioLibrary.csproj", "{943529F4-4E76-4550-8075-F3BB1857236D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Noleggio_TEST", "Noleggio_TEST\Noleggio_TEST.csproj", "{E054221D-FA9C-4B9C-ABDD-F72C95B8B25D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NoleggioWinForms", "NoleggioWinForms\NoleggioWinForms.csproj", "{C1865A39-B252-4C44-AEC0-324391D4560D}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -21,6 +25,14 @@ Global
 		{943529F4-4E76-4550-8075-F3BB1857236D}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{943529F4-4E76-4550-8075-F3BB1857236D}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{943529F4-4E76-4550-8075-F3BB1857236D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E054221D-FA9C-4B9C-ABDD-F72C95B8B25D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E054221D-FA9C-4B9C-ABDD-F72C95B8B25D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E054221D-FA9C-4B9C-ABDD-F72C95B8B25D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E054221D-FA9C-4B9C-ABDD-F72C95B8B25D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C1865A39-B252-4C44-AEC0-324391D4560D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C1865A39-B252-4C44-AEC0-324391D4560D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C1865A39-B252-4C44-AEC0-324391D4560D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C1865A39-B252-4C44-AEC0-324391D4560D}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
